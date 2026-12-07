@@ -1,0 +1,15 @@
+# Copy to .dev.vars for `npm run preview` (wrangler dev). Never commit .dev.vars.
+# These are placeholders only - fill in real values locally.
+
+AI_PROVIDER=openrouter
+OPENROUTER_API_KEY=
+# Server-only secret (no NEXT_PUBLIC_ prefix)
+GEMINI_API_KEY=
+NEXT_PUBLIC_APP_URL=http://localhost:8787
+
+NEXT_PUBLIC_CONVEX_URL=
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
+CLERK_SECRET_KEY=
+NEXT_PUBLIC_GOOGLE_AUTH_CLIENT_ID_KEY=
+NEXT_PUBLIC_GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=

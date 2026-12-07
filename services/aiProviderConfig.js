@@ -40,7 +40,7 @@ export function validateProviderEnvironment() {
   if (isOpenRouterProvider()) {
     return !!process.env.OPENROUTER_API_KEY;
   } else if (isGeminiProvider()) {
-    return !!process.env.NEXT_PUBLIC_GEMINI_API_KEY;
+    return !!process.env.GEMINI_API_KEY;
   }
   return false;
 }
@@ -52,8 +52,8 @@ export function validateProviderEnvironment() {
 export function getProviderErrorMessage() {
   if (isOpenRouterProvider() && !process.env.OPENROUTER_API_KEY) {
     return 'OPENROUTER_API_KEY environment variable is not set';
-  } else if (isGeminiProvider() && !process.env.NEXT_PUBLIC_GEMINI_API_KEY) {
-    return 'NEXT_PUBLIC_GEMINI_API_KEY environment variable is not set';
+  } else if (isGeminiProvider() && !process.env.GEMINI_API_KEY) {
+    return 'GEMINI_API_KEY environment variable is not set';
   }
   return 'Unknown provider configuration error';
 }

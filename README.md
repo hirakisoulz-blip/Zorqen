@@ -161,8 +161,8 @@ Create a `.env.local` file in the root directory:
 CONVEX_DEPLOYMENT=your_convex_deployment_id
 NEXT_PUBLIC_CONVEX_URL=https://your-project.convex.cloud
 
-# Google Gemini AI
-GOOGLE_GEMINI_API_KEY=your_gemini_api_key_here
+# Google Gemini AI (server-only, no NEXT_PUBLIC_ prefix)
+GEMINI_API_KEY=your_gemini_api_key_here
 
 # Google OAuth
 NEXT_PUBLIC_GOOGLE_CLIENT_ID=your_google_oauth_client_id
