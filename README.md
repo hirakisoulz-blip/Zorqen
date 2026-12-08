@@ -698,4 +698,4 @@ If you encounter issues or have questions:
 [![GitHub stars](https://img.shields.io/github/stars/priyyannshhu/astra-ai?style=social)](https://github.com/priyyannshhu/astra-ai)
 [![GitHub forks](https://img.shields.io/github/forks/priyyannshhu/astra-ai?style=social)](https://github.com/priyyannshhu/astra-ai)
 
-</div>
+</div>Cloudflare Workers hosting is configured for Zorqen.
