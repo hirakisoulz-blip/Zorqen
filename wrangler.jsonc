@@ -1,9 +1,13 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "zorqen",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-01",
-  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
@@ -11,12 +15,10 @@
   "observability": {
     "enabled": true
   },
-  // Non-secret runtime configuration only.
-  // Real secrets (OPENROUTER_API_KEY, GITHUB_CLIENT_SECRET) must be set with
-  // `wrangler secret put <NAME>`, never committed here.
   "vars": {
     "AI_PROVIDER": "openrouter",
-    // Set this to your deployed Workers URL / custom domain after the first deploy.
-    "NEXT_PUBLIC_APP_URL": "https://zorqen.hirakisoulz.workers.dev"
+    "NEXT_PUBLIC_APP_URL": "https://zorqen.hirakisoulz.workers.dev",
+    "NEXT_PUBLIC_CONVEX_URL": "https://striped-kiwi-973.eu-west-1.convex.cloud",
+    "NEXT_PUBLIC_GOOGLE_AUTH_CLIENT_ID_KEY": "1085785567797-tdmhvjgi9dkrkf8qfqj31238jdaqlb7s.apps.googleusercontent.com"
   }
 }
