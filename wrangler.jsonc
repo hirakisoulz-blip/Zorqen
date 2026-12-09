@@ -17,6 +17,6 @@
   "vars": {
     "AI_PROVIDER": "openrouter",
     // Set this to your deployed Workers URL / custom domain after the first deploy.
-    "NEXT_PUBLIC_APP_URL": "https://zorqen.<your-subdomain>.workers.dev"
+    "NEXT_PUBLIC_APP_URL": "https://zorqen.hirakisoulz.workers.dev"
   }
 }
